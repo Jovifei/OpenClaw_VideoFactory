@@ -2,7 +2,7 @@
 
 Updated: 2026-10-24；采用依据来自当前源码、provenance 和已保留的既有证据。
 
-**OpenMontage 已有选取并适配的源码，MoneyPrinterTurbo 已有文案草稿 adapter。** 旧“仅方法参考”的记录不适用于当前代码。详见 [当前审核](PROJECT_REVIEW.md)、根 LICENSE、THIRD_PARTY_NOTICES 和 third_party/openmontage/PROVENANCE.json。本页不改变已有许可证或第三方义务。
+**OpenMontage 已有选取并适配的源码，MoneyPrinterTurbo 已有文案草稿 adapter。** 旧“仅方法参考”的记录不适用于当前代码。详见 [当前审核](../PROJECT_REVIEW.md)、根 LICENSE、THIRD_PARTY_NOTICES 和 third_party/openmontage/PROVENANCE.json。本页不改变已有许可证或第三方义务。
 
 ## 1. 已采用的组件：保留，不重建
 

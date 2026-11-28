@@ -101,7 +101,7 @@ Personal IP is off by default. When Jovi explicitly opts in:
 - do not cover technical content or subtitles;
 - mascot failure must not block a normal mascot-off technical video.
 
-Read `docs/PINK_PIG_CURRENT_POLICY.md` and `config/mascot_usage.yaml`.
+Read `docs/brand/PINK_PIG_CURRENT_POLICY.md` and `config/mascot_usage.yaml`.
 
 ## Jianying policy
 

@@ -55,7 +55,7 @@ git -C .\external\ian-fenzhu-illustrations rev-parse HEAD
 - mascot-required brief 缺资产时 fail closed；普通技术视频可以无 mascot 继续；
 - 角色不能遮挡技术图、代码、公式、字幕。
 
-权威说明：`docs/PINK_PIG_CURRENT_POLICY.md` 与 `config/mascot_usage.yaml`。
+权威说明：`docs/brand/PINK_PIG_CURRENT_POLICY.md` 与 `config/mascot_usage.yaml`。
 
 ## Remotion
 

@@ -1,5 +1,9 @@
 # OpenClaw VideoFactory Agent Rules
 
+## 每次变更必须执行
+
+开始写文件、构建或提交前读取根 [MUST_RUN.md](MUST_RUN.md)。每次构建失败立即在该文件的错误台账记录命令、版本、根因、方案和复验；每次提交遵守其中的范围、路径、检查、变更编号和中文追溯要求。只读勘察不触发构建。
+
 <!-- BEGIN:codex-token-efficiency -->
 ## Token-efficient navigation
 
