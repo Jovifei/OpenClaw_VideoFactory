@@ -336,3 +336,4 @@ docs/变更记录/*
 !docs/变更记录/*.md
 !docs/版本记录.md
 !reports/change_requests/DOCS-20261128-001.json
+!reports/change_requests/DOCS-20261128-002.json

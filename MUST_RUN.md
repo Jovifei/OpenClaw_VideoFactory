@@ -28,6 +28,16 @@ git diff --check
 
 完成明确暂存并刷新清单后，再运行 `python scripts/check_documentation.py --check-package` 核对 Git 跟踪清单与当前 checkout 字节。默认模式不需要暂存，不会写入报告；需要报告时只向获准项目内指定 --report。
 
+### 包校验必须可以从 Git 重新检出
+
+SHA256SUMS.txt 的发布包基准为 Windows、Git core.autocrlf=true、core.eol=crlf，并应用仓库 .gitattributes（third_party/openmontage 和 LICENSE 保持 LF）；不改用户全局 Git 设置。生成时先检查生效的 clean/smudge/process 过滤器，没有验证的过滤器不得静默采用。其他平台或换行设置不承诺具有相同字节。
+
+不能只从当前工作树生成 checksum：Git clean 状态仍可能混有 LF/CRLF。明确暂存后，用 `git -c core.autocrlf=true -c core.eol=crlf checkout-index --all --prefix=项目内全新绝对目录/` 生成独立副本；prefix 必须以 / 结尾且目标不得已有文件。按 FILE_MANIFEST.txt 的全部跟踪路径，对副本实际文件字节生成 checksum，排除 checksum 文件自身；再把相同清单写入副本与待提交源文件。
+
+在该副本执行文档/包检查和既有 checksum-only 检查，保留准确命令、设置、退出码、报告路径、源码/索引身份。索引副本无 .git 时，仅对子进程设置 GIT_DIR 为源仓库 .git、GIT_WORK_TREE 为副本，并先核对 git ls-files 的清单身份；验证后撤销这两个进程变量。测试会创建 Git 仓库时不得继承它们。提交后从固定提交重新生成副本再验，合并提交再核对 tree 是否一致。
+
+已有工作区若只有历史换行不同，保留原文件，不为追求当前包检查 PASS 而批量重写业务/证据文件；明确当前工作区与受控检出副本的验证边界。产品阶段验收仍遵守原门禁。
+
 测试命令执行前设置 TEMP/TMP、pytest basetemp/cache_dir 和 Python 缓存路径到项目 tmp。本次示例路径为 tmp/docs-reorg-20261128；后续任务使用自己的变更编号目录。不得默默回退到 C:/Users、C:/Temp、D:/ 或桌面。
 
 移动文件后同时检查 Markdown 链接、行内路径、配置路径和程序调用；历史快照中带准确 SHA 的旧路径是原始证据，不批量替换。docs 检查器离线验证本地 Markdown 目标/标题和索引覆盖；外部 HTTP URL 需单独说明是否验证。
@@ -64,6 +74,17 @@ Python 或视频代码变更按实际影响选择对应 tests/phase1_local、tes
 - 回退：通过该变更提交的 revert PR，不 reset/clean 用户树。网络地址、视频生产和历史构建结果未在本次复验。
 
 验证回执：离线检查 PASS，29 份 docs 文档、36 份检查范围内 Markdown、100 个本地目标/锚点，无错误；文档检查器针对性测试 11 passed。原 25 份文档全部保留，八份历史归档与两份作品文案字节未变。报告 SHA-256：before-links.json 为 294234fdca93eccdd9e61e5614ed18843bff3dfa3bc20bcfa0f3b5f191827553，after-links.json 为 850552aba8293ac379d6d56eca972352dcb07677ab94038600b665d94e69da88。执行时源码为本轮 dirty 分支，正式提交通过唯一变更编号追溯，不能冒充已提交源码上的构建运行。
+
+### DOC-20261128-02：混合工作树校验通过，但新检出失败
+
+- 日期/状态：2026-11-28，FIXED（受控新索引副本的实际字节检查通过）；归属 DOCS-20261128-002。固定提交副本复验仍是 PR #3 合并前置条件。
+- 身份：be61f1a1c6186062eb9b316a73c57e9677b0cf60，Windows，Git core.autocrlf=true；源工作区 clean。
+- 复现：git checkout-index 生成 tmp/pr3-merge-20261128/checkout-before；设置该子进程的 GIT_DIR/GIT_WORK_TREE，再执行 python scripts/check_documentation.py --root 副本绝对路径 --check-package --report 副本/tmp/before-package.json。实际退出码 1，718 项 checksum mismatch，首项 .env.example。
+- 已确认根因：当前工作区的 LF/CRLF 与 Git 检出过滤后的字节不同；Git clean 并不证明它们相同。此前按混合工作区生成 SHA256SUMS，只证明本机文件匹配，不证明可重新检出。
+- 证据：.env.example 的旧工作区哈希 2d0821d039089a4cbe2e43ad2885fe159e56a8e89604d92a25dec87a764dee53；相同 Git 设置的新检出为 81adde4b3921b7ba91693bbc69d409b1bdf649865cea635249d83b19bd1ffa02。详细失败报告在上述副本 tmp。
+- 解决与复验：按本文件“包校验必须可以从 Git 重新检出”生成实际字节 checksum；保留现有业务文件、既有 checksum 检查函数和历史证据。本条关闭状态及固定提交复验以 DOCS-20261128-002 的合并审核回执为准。
+- 已实测：checkout-fixed-index 的 30 份 docs、102 个本地链接/锚点、1,877 项清单和 1,876 项 checksum PASS；90_acceptance_gate.checksum_checks 和 p0_gate_prereview.checksum_errors 均零错误；检查器 11 个测试通过。详细报告位于项目 tmp/pr3-merge-20261128，未运行两个脚本的完整 Gate。
+- 回退/边界：若新副本仍失败，禁止合并，不改业务 Gate 或删除条目绕过；通过引用该变更编号的 revert PR 回退元数据修复。未运行产品 Gate、provider 或视频构建。
 
 ### 既有历史错误 E1—E11
 

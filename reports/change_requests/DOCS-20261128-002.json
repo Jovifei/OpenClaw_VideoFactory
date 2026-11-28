@@ -1,0 +1,53 @@
+{
+  "id": "DOCS-20261128-002",
+  "authorized_by": "Jovi: update the three approved project knowledge categories, review PR 3 and merge only after checks pass, then stop",
+  "base_sha": "be61f1a1c6186062eb9b316a73c57e9677b0cf60",
+  "category": "documentation package reproducibility and reviewed merge",
+  "status": "READY_FOR_COMMIT",
+  "ponytail_scope": {
+    "callers": [
+      "MUST_RUN.md",
+      "docs/README.md",
+      "tasks/todo.md",
+      "approved Obsidian project workflow slot"
+    ],
+    "tests": [
+      "existing tests/docs",
+      "fresh checkout documentation/package check",
+      "existing checksum-only functions; no full product gate"
+    ],
+    "fixtures": "isolated index checkout in project tmp; no downloads",
+    "config": "precise ignore exception for this request; no global Git setting or production config changes",
+    "exports": [
+      "FILE_MANIFEST.txt",
+      "SHA256SUMS.txt",
+      "docs/变更记录/DOCS-20261128-002.md",
+      "docs/版本记录.md"
+    ]
+  },
+  "preserve": [
+    "business code and runtime bytes in existing checkout",
+    "all original documents",
+    "project phase",
+    "existing knowledge prose and managed content"
+  ],
+  "observed_failure": {
+    "source": "be61f1a fresh index checkout, Windows core.autocrlf=true",
+    "exit_code": 1,
+    "checksum_mismatches": 718,
+    "first_path": ".env.example"
+  },
+  "outputs": "E:/project/OpenClaw_VideoFactory/tmp/pr3-merge-20261128; knowledge operation state only E:/AI_Tools/Codex/data/codex-memory",
+  "stop_after": "approved PR 3 merged, local main synchronized and exact merge verified; no business/video continuation",
+  "verification": {
+    "fresh_index_checkout_package": "PASS",
+    "documents": 30,
+    "local_links": 102,
+    "manifest_files": 1877,
+    "checksums": 1876,
+    "focused_tests": 11,
+    "existing_checksum_functions": "PASS; zero errors",
+    "knowledge_checkpoint": "MEMORY_UPDATED; readback PASS; existing text preserved",
+    "fixed_commit_checkout": "required before merge"
+  }
+}

@@ -48,6 +48,7 @@ Updated: 2026-11-28 · 变更编号：DOCS-20261128-001
 
 - [MUST_RUN.md](../MUST_RUN.md)：每次提交、构建前后的必行步骤及错误/根因/方案/复验台账。
 - [本次变更记录](变更记录/DOCS-20261128-001.md)、[版本记录](版本记录.md)：改动、验证、回退与正式版本的关系。
+- [PR #3 检出一致性修复](变更记录/DOCS-20261128-002.md)：新副本的 checksum 验证与获准合并边界。
 - [START_HERE_CODEX](../START_HERE_CODEX.md)、[当前 Phase 1 runbook](../runbook/11_PHASE1_COMPLETION.md)：阅读入口。旧 P0/P1 编号的其他 runbook 按历史兼容用途理解。
 
 运行 `python scripts/check_documentation.py` 检查本索引覆盖、docs 和当前入口的本地 Markdown 目标、标题锚点；联网 URL 不在离线检查范围。
