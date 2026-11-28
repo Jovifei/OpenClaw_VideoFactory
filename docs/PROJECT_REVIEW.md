@@ -2,7 +2,7 @@
 
 ## 2026-10-25 整理收尾与停止
 
-Jovi 明确本轮只整理项目与流程，交付后停止。本轮不继续开发、修复、制作视频、处理 provider 或推进阶段。需求/路线与协作流程已经集中维护，当前交接及后续待处理项见 [CURRENT_HANDOFF](../handoff/codex/CURRENT_HANDOFF.md)，工作方法见 [MAINTENANCE](MAINTENANCE.md#协作与收尾流程)。
+Jovi 明确本轮只整理项目与流程，交付后停止。本轮不继续开发、修复、制作视频、处理 provider 或推进阶段。需求/路线与协作流程已经集中维护，当前交接及后续待处理项见 [CURRENT_HANDOFF](../handoff/codex/CURRENT_HANDOFF.md)，工作方法见 [MAINTENANCE](governance/MAINTENANCE.md#协作与收尾流程)。
 
 远端已完成对 PR #2 / 10679a1 的 GitHub 静态审核，并发布 [COMMENTED 审核](https://github.com/Jovifei/OpenClaw_VideoFactory/pull/2#pullrequestreview-5637034950)，内容结论为 CHANGES_REQUIRED。六项发现逐条登记在当前交接；本轮不实施，也不自动合并。远端没有本机测试、人审或 Gate 的独立通过证明。后续 10679a1 本机回归记录已补充到文档交付，仍不能代替再审批准。
 

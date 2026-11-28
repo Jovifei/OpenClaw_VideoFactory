@@ -1,0 +1,71 @@
+{
+  "id": "DOCS-20261128-001",
+  "category": "documentation organization and required verification workflow",
+  "authorized_by": "Jovi",
+  "base_sha": "df498954848d567cf8ed05295ed232a1d614801e",
+  "scope": [
+    "Classify docs by current function, versioned deliverable and historical purpose",
+    "Repair documentation indexes and relative links; retain fixed canonical and installer entry paths",
+    "Extend existing root MUST_RUN.md with required commit steps and reproducible error/solution ledger",
+    "Add a standard-library documentation link/index check with focused unit tests",
+    "Update documentation change/version records, tracked file list and checkout checksums; commit on a short branch"
+  ],
+  "preserve": [
+    "all original documentation content",
+    "all user media and runtime data",
+    "product phase and existing code behavior",
+    "unrelated ignored files and historical evidence"
+  ],
+  "deletion_policy": "No deletion without explicit per-file approval; no confirmed disposable document found during read-only inventory",
+  "ponytail_scope": {
+    "callers": [
+      "README.md",
+      "START_HERE_CODEX.md",
+      "AGENTS.md",
+      "MUST_RUN.md",
+      "tracked Markdown navigation",
+      "installer compatibility entry"
+    ],
+    "tests": [
+      "tests/docs/test_check_documentation.py"
+    ],
+    "fixtures": "Only small temporary Markdown fixtures in focused tests",
+    "config": "Only ignore allowlists for new documentation/check artifacts if needed; no phase/runtime config changes",
+    "exports": [
+      "docs/README.md",
+      "docs/archive/README.md",
+      "FILE_MANIFEST.txt",
+      "SHA256SUMS.txt"
+    ]
+  },
+  "status": "READY_FOR_COMMIT",
+  "document_moves": {
+    "docs/MAINTENANCE.md": "docs/governance/MAINTENANCE.md",
+    "docs/archive/HISTORY_AND_DECISIONS.md": "docs/governance/HISTORY_AND_DECISIONS.md",
+    "docs/OPEN_SOURCE_SKILL_MATRIX.md": "docs/integrations/OPEN_SOURCE_SKILL_MATRIX.md",
+    "docs/MONEYPRINTER_TURBO_SETUP.md": "docs/integrations/MONEYPRINTER_TURBO_SETUP.md",
+    "docs/FEISHU_LARK_CLI_INTEGRATION.md": "docs/integrations/FEISHU_LARK_CLI_INTEGRATION.md",
+    "docs/PINK_PIG_CURRENT_POLICY.md": "docs/brand/PINK_PIG_CURRENT_POLICY.md",
+    "docs/REFERENCE_TOOL_MATRIX.md": "docs/reference/REFERENCE_TOOL_MATRIX.md",
+    "docs/REFERENCE_VIDEO_ANALYSIS.md": "docs/reference/REFERENCE_VIDEO_ANALYSIS.md",
+    "docs/SECURITY.md": "docs/security/SECURITY.md",
+    "docs/SECURE_INSTALL_GUIDE.md": "docs/security/SECURE_INSTALL_GUIDE.md",
+    "docs/WEBSITE_PRODUCT_PROMO_COPY_V2.md": "docs/deliverables/website-product-promo/WEBSITE_PRODUCT_PROMO_COPY_V2.md",
+    "docs/WEBSITE_PRODUCT_PROMO_COPY_V3.md": "docs/deliverables/website-product-promo/WEBSITE_PRODUCT_PROMO_COPY_V3.md"
+  },
+  "verification": {
+    "local_documents": 29,
+    "original_documents_preserved": 25,
+    "local_links_and_anchors": 100,
+    "focused_tests_passed": 11,
+    "archive_and_deliverable_byte_identity": true,
+    "package_check": "PASS: exact tracked list and Windows checkout bytes, rechecked before commit",
+    "not_run": [
+      "video build",
+      "provider",
+      "product gate",
+      "external URL availability"
+    ]
+  },
+  "deleted_documents": []
+}

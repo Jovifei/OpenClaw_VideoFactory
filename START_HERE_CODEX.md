@@ -6,7 +6,7 @@ Updated: 2026-10-25
 
 Jovi 于 2026-10-25 明确：本次只整理项目与流程，交付后停止。不得依据旧任务、远端方案或“下一步”自动继续开发、修复、制作视频或推进阶段。后续执行须由 Jovi 重新明确启动。
 
-整理交接见 [CURRENT_HANDOFF](handoff/codex/CURRENT_HANDOFF.md)，协作与收尾流程见 [MAINTENANCE](docs/MAINTENANCE.md#协作与收尾流程)。产品 Phase 1 仍为 in_progress；本轮整理完成不代表产品验收通过。
+整理交接见 [CURRENT_HANDOFF](handoff/codex/CURRENT_HANDOFF.md)，协作与收尾流程见 [MAINTENANCE](docs/governance/MAINTENANCE.md#协作与收尾流程)。产品 Phase 1 仍为 in_progress；本轮整理完成不代表产品验收通过。
 
 ## 必读顺序
 
@@ -16,6 +16,7 @@ Jovi 于 2026-10-25 明确：本次只整理项目与流程，交付后停止。
 4. [产品路线](docs/PRODUCT_PHASES.md)。
 5. [审核说明](docs/PROJECT_REVIEW.md)和[当前交接](handoff/codex/CURRENT_HANDOFF.md)。
 6. tasks/todo.md、当前 Change Request，再读对应代码/Schema/测试。
+7. 根 [MUST_RUN.md](MUST_RUN.md)：每次修改/构建/提交的必行步骤与错误台账；归类导航见 [docs/README.md](docs/README.md)。
 
 当前是 PHASE_1_LOCAL_VIDEO_FACTORY / in_progress。本轮合并清理不代表 Phase 1 正式通过。
 
@@ -56,4 +57,4 @@ git diff --check
 - Phase 2 飞书/Cron、Formal Gate、模型下载和发布继续受原阶段门禁约束。
 - DaVinci 最近仅记录 MCP 环境准备；Resolve 实际连接/剪辑/导出未验收。
 
-旧过程文档从 archive/pre-cleanup-20261023 查回；当前操作不要求通读历史。reports/ 里仍有测试夹具和哈希证据，不能按日期批量删除。详见 [维护约定](docs/MAINTENANCE.md)。
+旧过程文档从 archive/pre-cleanup-20261023 查回；当前操作不要求通读历史。reports/ 里仍有测试夹具和哈希证据，不能按日期批量删除。详见 [维护约定](docs/governance/MAINTENANCE.md)。

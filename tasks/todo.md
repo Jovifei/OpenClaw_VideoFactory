@@ -1,5 +1,31 @@
 # 本轮整理与停止点
 
+## DOCS-20261128-002：知识库同步与 PR #3 合并复核
+
+- [x] 核对 clean 分支和远端固定 SHA；定位获准知识库 workflow 页；独立审核 PR #3。
+- [x] 复现新 Windows checkout 的 718 项 checksum mismatch，阻止直接合并；问题不涉及业务逻辑。
+- [x] 仅修正文档、清单与 checksum 生成依据，在隔离 checkout 复验；不重写现有业务文件的行尾。
+- [x] 更新当前项目知识库的文档结构、提交步骤和错误台账规范，保留既有内容并读回。
+- [ ] 复查远端最终 SHA、审核与检查，按 Jovi 本轮明确授权合并 PR #3；同步 main，核对结果后停止。
+
+Review：本次包验收必须以固定 Git 检出设置的全新副本为准，旧混合工作树的 PASS 不再作为可重建包的证据。不运行完整产品 Gate、业务构建、provider 或视频制作，不更改项目目标。
+
+修复验证：全新索引副本文档/包检查通过（30 docs、102 本地链接、1,877 跟踪文件、1,876 checksum），两个既有 checksum-only 函数均零错误，11 个针对性测试通过。知识库 MEMORY_UPDATED 且读回保留旧内容。最后一项合并与停止状态以远端 PR #3、固定提交复验和最终交付回执为准，不能凭本清单自动继续下一阶段。
+
+## DOCS-20261128-001：功能/历史归类与提交纪律
+
+- [x] 核对当前 clean main df49895、Orca 项目历史与 25 份本地文档；不沿用旧分支状态。
+- [x] 按功能、作品版本和历史归档归类，保留 canonical/安装脚本固定入口，不擅自删除。
+- [x] 修复索引、移动后的相对链接与引用，补充可重复执行的文档检查和负例验证。
+- [x] 完善根 MUST_RUN.md 的提交步骤、构建错误/根因/方案/复验台账及必读入口。
+- [x] 核对 25 份原文档保留、八份历史归档/两版文案字节未变；明确提交范围、清单/hash 检查与中文变更编号。
+
+Review：离线文档检查 29 份 docs、100 个本地链接/锚点通过，检查器 11 个针对性测试通过。没有可确认绝对无用的文档，没有删除。提交前必须再通过 --check-package 与 git diff --check；实际提交 SHA、推送与 PR 状态以最终交付回执为准，不自动合并 main。外部 URL、视频构建和产品 Gate 未验证。
+
+提交前包检查：1,875 项文件清单和 1,874 项 checkout checksum 通过；git diff --check 通过。项目管理台 revision 查询返回 WinError 10061（连接拒绝），未成功上报，不自动重试；待连接恢复后按新 revision 补报，不影响本次文档交付。
+
+本轮只做文档及文档验证工具，不运行视频生产、provider 或产品阶段 Gate。下文保留此前阶段的交接记录，不自动续做。
+
 > 2026-11-07：Jovi 批准 PR #2（F01–F06 修复与证据）经本地合并落入 main；此前“代码修复仍在草稿 PR #2”的表述已过时。
 
 Updated: 2026-10-25 · 范围：只整理项目和流程，交付后停止。
@@ -13,6 +39,6 @@ Updated: 2026-10-25 · 范围：只整理项目和流程，交付后停止。
 
 此前源码 10679a1 的本机回归为 684 passed、1 skipped、2 deselected、4 subtests passed；它属于已有证据，本次仅核对引用和身份。Phase 1 仍 in_progress；后续媒体、人审、I2C、Gate、飞书/Cron不属于本轮执行范围。
 
-交接：[CURRENT_HANDOFF](../handoff/codex/CURRENT_HANDOFF.md)。流程：[MAINTENANCE](../docs/MAINTENANCE.md#协作与收尾流程)。审核：[PROJECT_REVIEW](../docs/PROJECT_REVIEW.md)。
+交接：[CURRENT_HANDOFF](../handoff/codex/CURRENT_HANDOFF.md)。流程：[MAINTENANCE](../docs/governance/MAINTENANCE.md#协作与收尾流程)。审核：[PROJECT_REVIEW](../docs/PROJECT_REVIEW.md)。
 
 Review: 文档与机器索引需分别表达“整理交付完成”“PR 待处理”和“产品阶段未通过”。完成最后一项后停止，不因遗留项或远端回复自动续做。

@@ -1,62 +1,56 @@
-# 当前文档索引
+# 文档索引：按功能与历史归类
 
-Updated: 2026-11-07 · 本索引合并 main 整合（2026-10-24 唯一职责表）与 2026-11-07 功能归档。
+Updated: 2026-11-28 · 变更编号：DOCS-20261128-001
 
-| 文件 | 唯一职责 |
-|---|---|
-| [PRODUCT_REQUIREMENTS.md](PRODUCT_REQUIREMENTS.md) | 用户目标、输入输出、需求与验收 |
-| [CURRENT_ARCHITECTURE.md](CURRENT_ARCHITECTURE.md) | 当前技术路线和代码职责 |
-| [PRODUCT_PHASES.md](PRODUCT_PHASES.md) | 阶段顺序、下一步与完成门槛 |
-| [PROJECT_REVIEW.md](PROJECT_REVIEW.md) | 本轮整合、验证、阻塞与审核入口 |
-| [MAINTENANCE.md](MAINTENANCE.md) | 清理边界和历史恢复 |
-| [HISTORY_AND_DECISIONS.md](HISTORY_AND_DECISIONS.md) | 当前有效的重要决定 |
-| [OPEN_SOURCE_SKILL_MATRIX.md](OPEN_SOURCE_SKILL_MATRIX.md) | 开源采用、版本、许可证 |
-| [PINK_PIG_CURRENT_POLICY.md](PINK_PIG_CURRENT_POLICY.md) | 品牌角色与原始素材 |
-| [REFERENCE_VIDEO_ANALYSIS.md](REFERENCE_VIDEO_ANALYSIS.md) | 参考视频权利与原创分析 |
-| [REFERENCE_TOOL_MATRIX.md](REFERENCE_TOOL_MATRIX.md) | 参考工具能力边界 |
-| [MONEYPRINTER_TURBO_SETUP.md](MONEYPRINTER_TURBO_SETUP.md) | 可选文案草稿适配配置 |
+四个被 PROJECT_STATUS.yaml 等调用的权威入口保留原路径；其他说明按功能归类。历史方案和具体作品版本分别保存，全部原文档均保留，没有执行删除。
 
-执行入口：[START_HERE_CODEX](../START_HERE_CODEX.md)、[当前交接](../handoff/codex/CURRENT_HANDOFF.md)、[Phase 1 收口](../runbook/11_PHASE1_COMPLETION.md)、[当前任务](../tasks/todo.md)、[MUST_RUN](../MUST_RUN.md)（每次提交前必须执行的检查清单与错误台账）。
+## 当前权威入口
 
-事实冲突先看 PROJECT_STATUS.yaml、当前需求/架构、源码/Schema 与真实证据；本目录文档与历史方案冲突时，以当前文档为准。
+| 功能 | 文档 | 使用边界 |
+|---|---|---|
+| 需求与验收 | [PRODUCT_REQUIREMENTS.md](PRODUCT_REQUIREMENTS.md) | 用户目标和产品边界 |
+| 架构与模块 | [CURRENT_ARCHITECTURE.md](CURRENT_ARCHITECTURE.md) | 以当前源码/证据核对实现 |
+| 阶段与门禁 | [PRODUCT_PHASES.md](PRODUCT_PHASES.md) | 路线不是自动执行队列 |
+| 审核与证据 | [PROJECT_REVIEW.md](PROJECT_REVIEW.md) | 历史记录必须按日期/SHA 理解 |
+| 当前任务与交接 | [todo](../tasks/todo.md)、[CURRENT_HANDOFF](../handoff/codex/CURRENT_HANDOFF.md) | 不凭旧任务自动续做 |
 
-## 当前事实优先级
+## 功能文档
 
-1. `PROJECT_STATUS.yaml` — 当前阶段、已完成能力、已知缺口；
-2. `docs/CURRENT_ARCHITECTURE.md` — 当前 Phase 1 技术架构与强制/可选链路；
-3. `docs/PRODUCT_PHASES.md` — 产品阶段顺序与最终目标；
-4. `handoff/codex/CURRENT_HANDOFF.md` — 当前交接；
-5. `runbook/11_PHASE1_COMPLETION.md` — Phase 1 收口执行步骤；
-6. 当前源码、Schema、测试与真实运行证据；
-7. 历史归档（下节）仅用于解释"为什么走到这里"，不得覆盖上述事实。
+| 目录 | 文档 | 职责 |
+|---|---|---|
+| governance | [MAINTENANCE.md](governance/MAINTENANCE.md) | 维护、协作、恢复与停止条件 |
+| governance | [HISTORY_AND_DECISIONS.md](governance/HISTORY_AND_DECISIONS.md) | 仍有效的决定；已从误放的 archive 移出 |
+| reference | [REFERENCE_VIDEO_ANALYSIS.md](reference/REFERENCE_VIDEO_ANALYSIS.md) | 授权参考分析和原创重构 |
+| reference | [REFERENCE_TOOL_MATRIX.md](reference/REFERENCE_TOOL_MATRIX.md) | 分析工具能力与证据边界 |
+| integrations | [OPEN_SOURCE_SKILL_MATRIX.md](integrations/OPEN_SOURCE_SKILL_MATRIX.md) | 开源采用、版本、许可 |
+| integrations | [MONEYPRINTER_TURBO_SETUP.md](integrations/MONEYPRINTER_TURBO_SETUP.md) | 文案草稿适配器说明 |
+| integrations | [FEISHU_LARK_CLI_INTEGRATION.md](integrations/FEISHU_LARK_CLI_INTEGRATION.md) | Phase 2 条件性集成，本次不启动 |
+| brand | [PINK_PIG_CURRENT_POLICY.md](brand/PINK_PIG_CURRENT_POLICY.md) | 品牌、原始资产与 opt-in |
+| security | [SECURITY.md](security/SECURITY.md) | 安全与信任边界 |
+| security | [SECURE_INSTALL_GUIDE.md](security/SECURE_INSTALL_GUIDE.md) | 安装、来源与权限检查 |
+
+安装脚本引用的 [旧安装入口](SECURE_INSTALL_GUIDE.md)保留为跳转说明，不复制第二份规则。
+
+## 作品与版本
+
+| 作品 | 文档 | 适用边界 |
+|---|---|---|
+| 逐星推广 | [文案 V2](deliverables/website-product-promo/WEBSITE_PRODUCT_PROMO_COPY_V2.md) | 保留当时设计，不代表网站当前能力 |
+| 逐星推广 | [文案 V3](deliverables/website-product-promo/WEBSITE_PRODUCT_PROMO_COPY_V3.md) | 对应当时 v1.0.18 画面，不能据版本号判定 V2 可删 |
 
 ## 历史归档
 
-两层归档，都只作审计追溯，不作为当前执行入口：
+[archive/README.md](archive/README.md)按历史架构、计划、品牌设计和审核分类全部旧方案。历史只解释过去，不覆盖当前需求、源码、Schema 或证据；旧文件原路径保留，只修失效链接。
 
-- **`docs/archive/`（2026-11-07 功能归档）**：旧 `ARCHITECTURE.md`（被 CURRENT_ARCHITECTURE 取代）、`IMPLEMENTATION_PHASES.md`（被 PRODUCT_PHASES 取代）、`INSTALL_ORDER.md`、`SKILL_INTEGRATION_ARCHITECTURE.md`、`PINK_PIG_PHASE1_ARCHITECTURE.md`（含旧分辨率与旧 IP 资产假设，勿复制为当前政策）、`PINK_PIG_MVP_PLAN.md`、`PINK_PIG_VIDEO_FACTORY_DESIGN.md`、`PHASE1_REMOTE_AUDIT_20260906.md`。HISTORY_AND_DECISIONS.md 已升级为"当前有效的重要决定"留在主目录。
-- **Git 标签 `archive/pre-cleanup-20261023`（main 整理快照，56e9165）**：清理前的完整文档/任务/经验状态。恢复示例：`git show archive/pre-cleanup-20261023:tasks/lessons.md`。单次 Change Request 的历史实施计划（原 `docs/superpowers/`）已删除，从 Git 提交历史（`0f3b5b9` 及更早）查找。
+更早已精简的过程文件从 Git 标签 archive/pre-cleanup-20261023 按原路径查回，见 [历史恢复](governance/MAINTENANCE.md#历史恢复)。
 
-## 当前产品的几个易混点
+## 必须执行的流程与追溯
 
-### 分辨率不是全局固定值
+- [MUST_RUN.md](../MUST_RUN.md)：每次提交、构建前后的必行步骤及错误/根因/方案/复验台账。
+- [本次变更记录](变更记录/DOCS-20261128-001.md)、[版本记录](版本记录.md)：改动、验证、回退与正式版本的关系。
+- [PR #3 检出一致性修复](变更记录/DOCS-20261128-002.md)：新副本的 checksum 验证与获准合并边界。
+- [START_HERE_CODEX](../START_HERE_CODEX.md)、[当前 Phase 1 runbook](../runbook/11_PHASE1_COMPLETION.md)：阅读入口。旧 P0/P1 编号的其他 runbook 按历史兼容用途理解。
 
-- Douyin/知识短视频可使用 `1080×1920` 9:16；
-- Reference/Jianying 编辑任务可按 brief 使用 `1920×1080` 16:9；
-- Gate 应验证 Job 的 render profile，而不是把某一个分辨率硬编码成全局产品定义。
+运行 `python scripts/check_documentation.py` 检查本索引覆盖、docs 和当前入口的本地 Markdown 目标、标题锚点；联网 URL 不在离线检查范围。
 
-### Jianying 不是 Phase 1 Gate 的唯一渲染器
-
-Phase 1 的强制产品结果是**可复现、可解码、本地可审阅的 MP4 + evidence package**。剪映是可选的人工编辑/可编辑交付后端；草稿失败不能否定已经合格的本地 MP4。
-
-### Pink Pig 不是任意生成的 mascot
-
-`Jovifei/ian-fenzhu-illustrations` 提供 style/persona/composition 规范，不等于用户最终原始角色资产包。当前只有 Jovi 明确 opt-in 且提供原始资产 receipt 时才能启用个人 IP；否则保持 mascot off。
-
-### AI Director Provider 不是 Phase 1 的硬门
-
-Provider-neutral Director 代码存在，历史真实 Codex CLI Provider 曾受本机 cache 问题阻塞。当前 Phase 1 可以使用确定性/本地已验证输入闭环完成产品验收；不要重新把 Provider cache 修复升级成主线门禁。
-
-## 文档维护规则
-
-需求写入 `PRODUCT_REQUIREMENTS.md`，当前实现写入 `CURRENT_ARCHITECTURE.md`，未来顺序写入 `PRODUCT_PHASES.md`，审核证据写入 `PROJECT_REVIEW.md`；当前状态只在 `handoff/codex/CURRENT_HANDOFF.md` 与 `tasks/todo.md` 维护，不重复创建阶段总结或"最新版"文档。文档被后续决策取代时移入 `docs/archive/` 并在本索引登记；纯残留物直接删除；归档文档只修链接、不改历史结论。完整协作与收尾流程见 [MAINTENANCE.md](MAINTENANCE.md)，提交纪律与错误台账见根目录 `MUST_RUN.md`。
+删除判断：未发现可确认绝对无用的文档，全部保留。以后删除必须列出准确路径、依据与替代记录，先经 Jovi 同意。

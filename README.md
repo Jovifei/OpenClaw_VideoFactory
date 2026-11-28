@@ -4,7 +4,7 @@
 
 内容覆盖 **App、网页、嵌入式、原理图和硬件工程**。用户已确认继续视频工厂方向，后续可增加网页/App 操作入口。当前是 **Phase 1 本地视频工厂，in_progress，正式 Gate 尚未通过**。
 
-**本次整理交付后停止（2026-10-25）**：需求、架构、路线和协作流程已集中维护；不继续制作视频或自动开发下一阶段。[交接与待处理项](handoff/codex/CURRENT_HANDOFF.md) · [协作与收尾流程](docs/MAINTENANCE.md#协作与收尾流程)。
+**本次整理交付后停止（2026-10-25）**：需求、架构、路线和协作流程已集中维护；不继续制作视频或自动开发下一阶段。[交接与待处理项](handoff/codex/CURRENT_HANDOFF.md) · [协作与收尾流程](docs/governance/MAINTENANCE.md#协作与收尾流程)。
 
 | 要了解什么 | 当前文档 |
 |---|---|
@@ -31,4 +31,6 @@ SQLite 保存 Job、事件、阶段尝试和产物身份。主题/参考任务�
 
 ## 历史和维护
 
-旧过程文档已归纳，完整版本从 [archive/pre-cleanup-20261023](https://github.com/Jovifei/OpenClaw_VideoFactory/tree/archive/pre-cleanup-20261023) 按原路径查回。运行证据、权利、测试夹具、许可证按依赖保留。详见 [维护规则](docs/MAINTENANCE.md)。
+提交规范与构建错误台账统一维护于 [MUST_RUN.md](MUST_RUN.md)，每次修改/构建/提交必须执行。变更与发布追溯见 [版本记录](docs/版本记录.md)，文档分类见 [文档索引](docs/README.md)。
+
+旧过程文档已归纳，完整版本从 [archive/pre-cleanup-20261023](https://github.com/Jovifei/OpenClaw_VideoFactory/tree/archive/pre-cleanup-20261023) 按原路径查回。运行证据、权利、测试夹具、许可证按依赖保留。详见 [维护规则](docs/governance/MAINTENANCE.md)。

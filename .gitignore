@@ -305,3 +305,35 @@ schemas/p0_evidence_v2/
 # Review findings fix evidence (2026-11-07)
 !reports/phase1/review_findings_fix_evidence_20261107.json
 !reports/phase1/i2c_candidate004_unlock_20261107.json
+
+# DOCS-20261128-001: classified public Markdown and its change contract only.
+!docs/governance/
+docs/governance/*
+!docs/governance/*.md
+!docs/reference/
+docs/reference/*
+!docs/reference/*.md
+!docs/integrations/
+docs/integrations/*
+!docs/integrations/*.md
+!docs/brand/
+docs/brand/*
+!docs/brand/*.md
+!docs/security/
+docs/security/*
+!docs/security/*.md
+!docs/deliverables/
+docs/deliverables/*
+!docs/deliverables/website-product-promo/
+docs/deliverables/website-product-promo/*
+!docs/deliverables/website-product-promo/*.md
+!docs/archive/
+docs/archive/*
+!docs/archive/README.md
+!docs/SECURE_INSTALL_GUIDE.md
+!docs/变更记录/
+docs/变更记录/*
+!docs/变更记录/*.md
+!docs/版本记录.md
+!reports/change_requests/DOCS-20261128-001.json
+!reports/change_requests/DOCS-20261128-002.json
