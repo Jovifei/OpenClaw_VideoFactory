@@ -1,0 +1,14 @@
+{
+  "id": "DOCS-20261202-003",
+  "base_sha": "2b20c68477fec88adcf594bf15c86ccb9b501a9b",
+  "category": "implementation runbook after independent technical approval",
+  "design_gate": {"status": "PASS", "reviewers": ["gate_architecture", "gate_quality", "gate_release"], "approved_sha": "2b20c68477fec88adcf594bf15c86ccb9b501a9b"},
+  "ponytail_scope": {
+    "callers": ["docs/README.md", "technical review record", "tasks/todo.md"],
+    "tests": ["existing documentation checker tests", "tracked links and fresh checkout manifest/checksums"],
+    "fixtures": "project-scoped temporary documentation validation only",
+    "config": "two exact Git ignore exceptions for new documentation and change request",
+    "exports": ["detailed runbook", "three independent approval receipts", "version/change records", "FILE_MANIFEST.txt", "SHA256SUMS.txt"]
+  },
+  "out_of_scope": ["implementation or runtime changes", "media and provider executions", "account changes or publication", "main merge", "formal phase promotion"]
+}
