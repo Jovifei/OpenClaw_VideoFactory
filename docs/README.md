@@ -13,6 +13,7 @@ Updated: 2026-11-28 · 变更编号：DOCS-20261128-001
 | 阶段与门禁 | [PRODUCT_PHASES.md](PRODUCT_PHASES.md) | 路线不是自动执行队列 |
 | 主题到发布包 | [TOPIC_TO_PUBLISH_EXECUTION_PLAN.md](TOPIC_TO_PUBLISH_EXECUTION_PLAN.md) | 六个实施工作包、三条试片及各步验收 |
 | 技术关卡 | [三席独立审核](TOPIC_TO_PUBLISH_TECHNICAL_REVIEW.md) | 初审、修订及同一版本的通过证据 |
+| 执行手册 | [主题到发布包实施手册](TOPIC_TO_PUBLISH_IMPLEMENTATION_RUNBOOK.md) | 审批后的代码任务、测试、试片和交接 |
 | 审核与证据 | [PROJECT_REVIEW.md](PROJECT_REVIEW.md) | 历史记录必须按日期/SHA 理解 |
 | 当前任务与交接 | [todo](../tasks/todo.md)、[CURRENT_HANDOFF](../handoff/codex/CURRENT_HANDOFF.md) | 不凭旧任务自动续做 |
 
@@ -53,6 +54,7 @@ Updated: 2026-11-28 · 变更编号：DOCS-20261128-001
 - [PR #3 检出一致性修复](变更记录/DOCS-20261128-002.md)：新副本的 checksum 验证与获准合并边界。
 - [主题到发布包方案变更](变更记录/DOCS-20261202-001.md)：专家评审、三条试片及逐来源工作流记录。
 - [技术方案初审整改](变更记录/DOCS-20261202-002.md)：来源与授权、字幕成片与打包冻结、付费请求对账。
+- [技术审批与执行手册交付](变更记录/DOCS-20261202-003.md)：三席复审和独立实施工作单。
 - [START_HERE_CODEX](../START_HERE_CODEX.md)、[当前 Phase 1 runbook](../runbook/11_PHASE1_COMPLETION.md)：阅读入口。旧 P0/P1 编号的其他 runbook 按历史兼容用途理解。
 
 运行 `python scripts/check_documentation.py` 检查本索引覆盖、docs 和当前入口的本地 Markdown 目标、标题锚点；联网 URL 不在离线检查范围。

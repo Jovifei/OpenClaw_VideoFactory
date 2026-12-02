@@ -101,6 +101,7 @@ docs/PROJECT_REVIEW.md
 docs/README.md
 docs/SECURE_INSTALL_GUIDE.md
 docs/TOPIC_TO_PUBLISH_EXECUTION_PLAN.md
+docs/TOPIC_TO_PUBLISH_IMPLEMENTATION_RUNBOOK.md
 docs/TOPIC_TO_PUBLISH_TECHNICAL_REVIEW.md
 docs/archive/ARCHITECTURE.md
 docs/archive/IMPLEMENTATION_PHASES.md
@@ -127,6 +128,7 @@ docs/变更记录/DOCS-20261128-001.md
 docs/变更记录/DOCS-20261128-002.md
 docs/变更记录/DOCS-20261202-001.md
 docs/变更记录/DOCS-20261202-002.md
+docs/变更记录/DOCS-20261202-003.md
 docs/版本记录.md
 examples/ai_director_demo/README.md
 examples/ai_director_demo/factual_brief.json
@@ -990,6 +992,7 @@ reports/change_requests/DOCS-20261128-001.json
 reports/change_requests/DOCS-20261128-002.json
 reports/change_requests/DOCS-20261202-001.json
 reports/change_requests/DOCS-20261202-002.json
+reports/change_requests/DOCS-20261202-003.json
 reports/change_requests/GIT-REMOTE-BRANCH-CONSOLIDATION-011.json
 reports/change_requests/P0-AGENT-BINDING-REGRESSION-077.json
 reports/change_requests/P0-ARCHITECTURE-FREEZE-028A.json
