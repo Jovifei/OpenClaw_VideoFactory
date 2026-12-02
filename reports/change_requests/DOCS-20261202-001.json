@@ -1,0 +1,16 @@
+{
+  "id": "DOCS-20261202-001",
+  "base_sha": "f710ff2fb2c8666b2ea968157c207d97c74c48d8",
+  "category": "production execution design and source adoption documentation",
+  "scope": ["Expert review and discussion", "Write executable topic-to-release-package plan", "Update existing creator and project adoption matrix", "Keep navigation and version/change records current"],
+  "approved_product_decision": "One click prepares the release package; Jovi confirms publication in Douyin.",
+  "approved_pilots": ["project introduction", "embedded engineering explainer", "product explainer"],
+  "ponytail_scope": {
+    "callers": ["docs/README.md", "docs/PRODUCT_PHASES.md", "docs/integrations/OPEN_SOURCE_SKILL_MATRIX.md", "MUST_RUN.md CLI verification ledger"],
+    "tests": ["existing tests/docs", "document index and links", "CLI help only", "fresh checkout manifest and checksum"],
+    "fixtures": "temporary docs test and Windows checkout paths under this project's tmp directory",
+    "config": "exact ignore exceptions for plan and change request; no runtime/provider/state configuration changes",
+    "exports": ["docs/TOPIC_TO_PUBLISH_EXECUTION_PLAN.md", "docs/integrations/OPEN_SOURCE_SKILL_MATRIX.md", "change/version records", "FILE_MANIFEST.txt", "SHA256SUMS.txt"]
+  },
+  "out_of_scope": ["product implementation", "generating media", "calling paid APIs", "publishing to Douyin", "formal phase promotion", "knowledge base writes without explicit confirmation"]
+}

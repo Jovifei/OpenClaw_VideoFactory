@@ -86,6 +86,13 @@ Python 或视频代码变更按实际影响选择对应 tests/phase1_local、tes
 - 已实测：checkout-fixed-index 的 30 份 docs、102 个本地链接/锚点、1,877 项清单和 1,876 项 checksum PASS；90_acceptance_gate.checksum_checks 和 p0_gate_prereview.checksum_errors 均零错误；检查器 11 个测试通过。详细报告位于项目 tmp/pr3-merge-20261128，未运行两个脚本的完整 Gate。
 - 回退/边界：若新副本仍失败，禁止合并，不改业务 Gate 或删除条目绕过；通过引用该变更编号的 revert PR 回退元数据修复。未运行产品 Gate、provider 或视频构建。
 
+### DOC-20261202-01：主题 CLI 示例缺少 phase1 子命令
+
+- 状态 FIXED。基线 `f710ff2fb2c8666b2ea968157c207d97c74c48d8`，项目根目录，Windows，本轮仅编辑文档。
+- 把 `python scripts/factory.py --help` 用作 Phase 1 入口会退出 78，并提示 `scripts/factory.py phase1`。根因是包装器只在收到明确 `phase1` 或 `candidate` 子命令时分派。此错误保护了阶段边界。
+- `DOCS-20261202-001` 修正文档为 `python scripts/factory.py phase1 ...`。正确入口及 create-subject、attach-research、run、status 的 `--help` 复验均退出 0。证据 `tmp/topic-plan-20261202/cli-help.json`，SHA-256 `02a3c44f7ba08c5b68dc4070e3987a0041cdeca361c9f99ea346d8a2ca18494f`。仅验证入口和参数，实际生产由 W 包验收。
+- 回退跟随该文档变更的 revert。以后公开运行命令先执行只读 `--help`，并保留完整子命令。
+
 ### 既有历史错误 E1—E11
 
 来源：df49895 的 MUST_RUN.md（2026-11-07 台账）。以下保留问题与处理思路，本轮未重新调用 provider、TTS、模型、媒体或 worktree 清理验证，状态统一为“历史未复验”。
