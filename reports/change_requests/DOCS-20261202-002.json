@@ -1,0 +1,15 @@
+{
+  "id": "DOCS-20261202-002",
+  "base_sha": "ea25415bab83970b9c1da6a8fa4b203159409600",
+  "category": "technical design gate and blocker resolution",
+  "scope": ["Review the same immutable design with three independent reviewers", "Close design blockers and resubmit the revised technical documents", "Preserve existing product phase and code behavior"],
+  "ponytail_scope": {
+    "callers": ["docs/TOPIC_TO_PUBLISH_EXECUTION_PLAN.md", "docs/integrations/OPEN_SOURCE_SKILL_MATRIX.md", "docs/README.md"],
+    "tests": ["existing documentation checker tests", "links and controlled fresh Windows package checks"],
+    "fixtures": "temporary documentation test files and checkout-index snapshot in project tmp",
+    "config": "exact .gitignore exceptions for change request and review document only",
+    "exports": ["technical review record", "change/version trace", "FILE_MANIFEST.txt", "SHA256SUMS.txt"]
+  },
+  "sequence": "Detailed execution runbook starts only after all three independent reviewers approve the same technical commit. Implementation is a later scope.",
+  "out_of_scope": ["runtime code or database edits", "media production", "provider calls", "account changes or publication", "phase promotion"]
+}
